@@ -38,3 +38,7 @@ _import_
 
 _when there are multiple databases_
 > platform sql --relationship database_name -e master < my_database_snapshot.sql
+
+### Check Disk space
+ssh to cluster
+> df -h -x tmpfs -x squashfs | grep -v /run/shared
